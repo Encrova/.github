@@ -1,17 +1,37 @@
 # Encrova
 
-Technology for privacy and productivity. We are the company behind Hidenc.
+**Privacy and productivity technology, built so that only you hold the keys.**
+Encrova Holding Limited · Hong Kong · Operating since 2020
 
-## Products
+## What we build
 
-- **Hidenc**: private messaging without a phone number. End-to-end encrypted chats, groups, voice messages and voice and video calls. iPhone, iPad and Android. [hidenc.com](https://hidenc.com)
-- **Hidenc Vault**: an encrypted vault for documents, photos, notes and voice recordings. iPhone, iPad and Android. [hidenc.com/vault](https://hidenc.com/vault)
-- **Hidenc Workplace**: encrypted workspaces for teams and companies. Coming soon.
+| | |
+|---|---|
+| **Hidenc** | Private messaging without a phone number. End-to-end encrypted messages, voice notes and calls. iPhone, iPad and Android. |
+| **Hidenc Vault** | An encrypted vault for documents, photos, notes and voice recordings. Encrypted on your phone before it leaves it. |
+| **Hidenc Workplace** | Encrypted workspaces for teams and companies. Coming soon. |
 
-## Security
+## How we work
 
-Found a vulnerability? Read our [security policy](https://github.com/encrova-holding/.github/blob/main/SECURITY.md) or write to report@encrova.com.
+- **End-to-end encryption, always on.** Nothing to turn on, in every chat and call.
+- **Your keys stay with you.** Your account is 12 words created on your phone. We never see them and we will never ask for them.
+- **No phone number or email to sign up.**
+- **No third-party ads. No data sales.**
+- **Signed and reviewed code.** Changes to our apps are signed and reviewed before they ship.
+- **Security review before every release.**
 
-[encrova.com](https://encrova.com) · [hidenc.com](https://hidenc.com)
+## Open resources
 
-Encrova Holding Limited, Hong Kong. Hidenc® is a registered trademark of Encrova Holding Limited in the United States. Encrova™ is a trademark of Encrova Holding Limited.
+- [trust](https://github.com/Encrova/trust): how we protect the people who use our products.
+
+## Report a security issue
+
+To report a security issue, write to **support@encrova.com**. We will reply and keep you updated while we work on it. Read our [security policy](https://github.com/Encrova/.github/blob/main/SECURITY.md).
+
+## Leadership
+
+**J. Mauricio Mosquera**, Founder & CEO
+
+[encrova.com](https://encrova.com) · [hidenc.com](https://hidenc.com) · [Trust](https://encrova.com/trust)
+
+Hidenc® is a registered trademark of Encrova Holding Limited in the United States.
