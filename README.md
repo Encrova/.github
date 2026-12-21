@@ -24,11 +24,3 @@ By pull request, with signed commits and review.
 - [encrova.com](https://encrova.com) · [hidenc.com](https://hidenc.com)
 
 Encrova Holding Limited, Hong Kong.
-
-<!--
-BORRADOR (quitar antes de publicar):
-- No se toca profile/README.md; solo se enlaza.
-- Va en inglés, como el resto de archivos públicos del repositorio.
-No LICENSE file: © Encrova Holding Limited, all rights reserved.
-The files in this repository (such as SECURITY.md) are GitHub's default community health files: they apply to every repository in the organization that does not have its own.
--->
